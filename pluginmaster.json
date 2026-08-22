@@ -1,0 +1,20 @@
+[
+  {
+    "Author": "nucode1498",
+    "Name": "XIV Combo Expanded",
+    "Punchline": "Condenses combos and mutually exclusive abilities onto a single button.",
+    "Description": "This plugin condenses combos and mutually exclusive abilities onto a single button.",
+    "InternalName": "XIVComboExpanded",
+    "AssemblyVersion": "2.0.6.3",
+    "DalamudApiLevel": 15,
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/nucode1498/XIVComboExpanded",
+    "IconUrl": "https://raw.githubusercontent.com/nucode1498/MyDalamudPlugins/master/plugins/XIVComboExpanded/images/icon.png",
+    "ImageUrls": [],
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/nucode1498/MyDalamudPlugins/master/plugins/XIVComboExpanded/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/nucode1498/MyDalamudPlugins/master/plugins/XIVComboExpanded/latest.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/nucode1498/MyDalamudPlugins/master/plugins/XIVComboExpanded/latest.zip",
+    "IsHide": false,
+    "IsTestingExclusive": false
+  }
+]
