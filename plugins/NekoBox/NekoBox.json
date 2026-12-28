@@ -1,0 +1,21 @@
+{
+  "Author": "nucode1498",
+  "Name": "NekoBox",
+  "InternalName": "NekoBox",
+  "AssemblyVersion": "0.0.0.1",
+  "Description": "A Dalamud example plugin with a main window, configuration UI, and slash command.",
+  "ApplicableVersion": "any",
+  "RepoUrl": "https://github.com/nucode1498/NekoBox",
+  "Tags": [
+    "sample",
+    "plugin",
+    "goats"
+  ],
+  "DalamudApiLevel": 15,
+  "LoadRequiredState": 0,
+  "LoadSync": false,
+  "CanUnloadAsync": false,
+  "LoadPriority": 0,
+  "Punchline": "Simple example plugin.",
+  "AcceptsFeedback": true
+}

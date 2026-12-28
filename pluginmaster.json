@@ -16,5 +16,23 @@
     "DownloadLinkTesting": "https://raw.githubusercontent.com/nucode1498/MyDalamudPlugins/master/plugins/XIVComboExpanded/latest.zip",
     "IsHide": false,
     "IsTestingExclusive": false
+  },
+  {
+    "Author": "nucode1498",
+    "Name": "NekoBox",
+    "Punchline": "Simple example plugin.",
+    "Description": "A Dalamud example plugin with a main window, configuration UI, and slash command.",
+    "InternalName": "NekoBox",
+    "AssemblyVersion": "0.0.0.1",
+    "DalamudApiLevel": 15,
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/nucode1498/NekoBox",
+    "IconUrl": "https://raw.githubusercontent.com/nucode1498/MyDalamudPlugins/master/plugins/NekoBox/images/icon.png",
+    "ImageUrls": [],
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/nucode1498/MyDalamudPlugins/master/plugins/NekoBox/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/nucode1498/MyDalamudPlugins/master/plugins/NekoBox/latest.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/nucode1498/MyDalamudPlugins/master/plugins/NekoBox/latest.zip",
+    "IsHide": false,
+    "IsTestingExclusive": false
   }
 ]
