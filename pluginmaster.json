@@ -20,10 +20,10 @@
   {
     "Author": "nucode1498",
     "Name": "NekoBox",
-    "Punchline": "Simple example plugin.",
-    "Description": "A Dalamud example plugin with a main window, configuration UI, and slash command.",
+    "Punchline": "Lobbies for multiboxing.",
+    "Description": "Create a lobby, let others join with a code, and send chat commands to every member who allows them.",
     "InternalName": "NekoBox",
-    "AssemblyVersion": "0.0.0.1",
+    "AssemblyVersion": "0.0.0.2",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/nucode1498/NekoBox",
