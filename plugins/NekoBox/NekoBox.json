@@ -2,7 +2,7 @@
   "Author": "nucode1498",
   "Name": "NekoBox",
   "InternalName": "NekoBox",
-  "AssemblyVersion": "0.0.0.8",
+  "AssemblyVersion": "1.0.0.0",
   "Description": "Create a lobby, let others join with a code, and send chat commands to every member who allows them.",
   "ApplicableVersion": "any",
   "RepoUrl": "https://github.com/nucode1498/NekoBox",

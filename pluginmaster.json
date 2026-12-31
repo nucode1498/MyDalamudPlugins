@@ -23,7 +23,7 @@
     "Punchline": "Lobbies for multiboxing.",
     "Description": "Create a lobby, let others join with a code, and send chat commands to every member who allows them.",
     "InternalName": "NekoBox",
-    "AssemblyVersion": "0.0.0.8",
+    "AssemblyVersion": "1.0.0.0",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/nucode1498/NekoBox",
